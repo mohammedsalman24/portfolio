@@ -62,7 +62,7 @@ export default function Resume() {
               <div className={`flex h-full flex-col items-center justify-center gap-4 px-6 py-8 text-center ${isDark ? 'bg-dark-800' : 'bg-white'}`}>
                 <FileText size={48} className="text-primary-500 shrink-0" />
                 <p className={`max-w-md ${isDark ? 'text-dark-300' : 'text-dark-600'}`}>
-                  Resume preview is unavailable. Add your PDF to <code className="font-mono text-sm">public/resume/mohammedsalman-SDET.pdf</code> to enable viewing and download.
+                  Resume preview is unavailable. Add your PDF to <code className="font-mono text-sm">public/resume/mohammedSalman_SDET.pdf</code> to enable viewing and download.
                 </p>
               </div>
             )}
