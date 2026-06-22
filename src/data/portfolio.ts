@@ -82,7 +82,7 @@ export interface Project {
 
 export const PROFILE_IMAGE = '/images/profile.jpg';
 export const PROFILE_IMAGE_FALLBACK = 'https://avatars.githubusercontent.com/u/202506659?v=4';
-export const RESUME_PATH = '/resume/MohammedSalman_Resume.pdf';
+export const RESUME_PATH = '/resume/mohammedsalman-SDET.pdf';
 
 export interface Certification {
   title: string;
